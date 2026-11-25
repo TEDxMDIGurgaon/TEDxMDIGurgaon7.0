@@ -1,0 +1,22 @@
+{
+  "label": "The story so far",
+  "title": "By the numbers.",
+  "items": [
+    {
+      "source": "editions",
+      "label": "editions since 2021"
+    },
+    {
+      "source": "speakers",
+      "label": "past speakers featured"
+    },
+    {
+      "value": 600,
+      "label": "in-person attendees"
+    },
+    {
+      "value": 150000,
+      "label": "online audience"
+    }
+  ]
+}

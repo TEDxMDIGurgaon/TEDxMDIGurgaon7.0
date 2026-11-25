@@ -1,0 +1,29 @@
+{
+  "name": "tedxmdigurgaon-7",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "images": "node scripts/optimize-images.mjs",
+    "og": "node scripts/make-og.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "hero-bg": "node scripts/make-hero-bg.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "sharp": "^0.33.5",
+    "vite": "^5.4.11"
+  },
+  "description": "TEDx7.0 by TEDxMDIGurgaon. Static single-page site."
+}

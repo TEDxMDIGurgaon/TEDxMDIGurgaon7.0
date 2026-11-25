@@ -1,0 +1,247 @@
+/* Shared UI pieces: buttons, cards, edition pills, dialog, slide controls. */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3rem;
+  padding: 0.8rem 1.6rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition:
+    transform 0.25s var(--ease),
+    background-color 0.25s,
+    color 0.25s,
+    border-color 0.25s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Primary: red on dark/light, black on red. White text always passes on both. */
+.btn--primary {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
+}
+
+[data-theme='red'] .btn--primary {
+  background: #000;
+  border-color: #000;
+}
+
+.btn--primary:hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+[data-theme='light'] .btn--primary:hover,
+[data-theme='paper'] .btn--primary:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--fg);
+  border-color: var(--fg);
+}
+
+.btn--ghost:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.btn svg {
+  width: 1.1em;
+  height: 1.1em;
+}
+
+/* Speaker card */
+.speaker {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.speaker__media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.speaker__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.7s var(--ease);
+}
+
+.speaker:hover .speaker__media img {
+  transform: scale(1.04);
+}
+
+.monogram {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  font-size: clamp(3rem, 8vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--fg);
+  background:
+    linear-gradient(135deg, transparent 62%, var(--red) 62%),
+    var(--surface);
+}
+
+.speaker__name {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.speaker__tag {
+  margin-bottom: 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--red-ink);
+}
+
+.speaker__role {
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.speaker__bio {
+  margin-top: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Pill buttons (edition picker) */
+.tab {
+  flex: none;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.2rem;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  font-weight: 700;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.tab:hover {
+  border-color: var(--fg);
+}
+
+.tab[aria-pressed='true'] {
+  background: var(--fg);
+  color: var(--bg);
+  border-color: var(--fg);
+}
+
+/* Dialog (lightbox) */
+.lightbox {
+  width: min(96vw, 1100px);
+  max-height: 94vh;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.88);
+}
+
+.lightbox__img {
+  width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+  background: #000;
+}
+
+.lightbox__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.9rem 1.1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.lightbox__caption {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.icon-btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+.icon-btn svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.lightbox__nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Previous / pause / next */
+.slide-controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+[data-theme='light'] .icon-btn:hover,
+[data-theme='paper'] .icon-btn:hover {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+/* Small buttons */
+.btn--sm {
+  min-height: 2.5rem;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.9rem;
+}

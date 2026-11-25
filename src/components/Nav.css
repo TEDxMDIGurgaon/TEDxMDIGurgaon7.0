@@ -1,0 +1,127 @@
+.nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  color: #fff;
+  transition:
+    background-color 0.3s,
+    backdrop-filter 0.3s;
+}
+
+.nav--solid {
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.nav__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav-h);
+}
+
+.nav__brand {
+  display: flex;
+  align-items: center;
+}
+
+.nav__logo {
+  display: block;
+  width: auto;
+  height: 1.7rem;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.4vw, 2rem);
+}
+
+.nav__links a:not(.btn) {
+  position: relative;
+  padding: 0.4rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.nav__links a:not(.btn)::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 2px;
+  background: var(--red);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease);
+}
+
+.nav__links a:not(.btn):hover,
+.nav__links a[aria-current='true'] {
+  color: #fff;
+}
+
+.nav__links a:not(.btn):hover::after,
+.nav__links a[aria-current='true']::after {
+  transform: scaleX(1);
+}
+
+.nav__cta {
+  min-height: 2.5rem;
+  padding: 0.5rem 1.2rem;
+  font-size: 0.9rem;
+}
+
+.nav__toggle {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .nav__toggle {
+    display: inline-grid;
+  }
+
+  .nav__links {
+    /* absolute (not fixed): backdrop-filter on .nav would otherwise become its containing block */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: calc(100vh - var(--nav-h));
+    height: calc(100dvh - var(--nav-h));
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1.25rem;
+    padding: var(--gutter);
+    background: #000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition:
+      opacity 0.3s,
+      transform 0.3s var(--ease),
+      visibility 0.3s;
+  }
+
+  .nav__links.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .nav__links a:not(.btn) {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: #fff;
+  }
+
+  .nav__cta {
+    margin-top: 1rem;
+    font-size: 1rem;
+  }
+}

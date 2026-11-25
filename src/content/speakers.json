@@ -1,0 +1,11 @@
+{
+  "label": "Speakers",
+  "title": "The voices of TEDx7.0",
+  "teaser": {
+    "hint": "Tap the x",
+    "buttonLabel": "Reveal speaker lineup",
+    "message": "Speakers yet to be announced.",
+    "detail": "Follow us on [Instagram]({instagram}) or [join the waitlist](#waitlist) to hear first."
+  },
+  "speakers": []
+}

@@ -1,0 +1,69 @@
+/* Design tokens. Official TEDx palette only: red, black, white (plus a neutral paper grey).
+   Contrast notes (WCAG AA):
+   - #ed0028 on black is ~4.2:1  -> only for large text and graphics on dark sections.
+   - #ed0028 on white is ~4.5:1 and white on #ed0028 is the same -> fine for all text.
+   - #C70022 is used for small red text on light surfaces (~6:1). */
+:root {
+  --red: #ed0028;
+  --red-ink: #c70022;
+  --black: #000;
+  --white: #fff;
+
+  --font: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --space-section: clamp(5rem, 11vw, 9rem);
+  --radius: 14px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --nav-h: 64px;
+
+  --fs-display: clamp(2.9rem, 9.5vw, 8rem);
+  --fs-h2: clamp(2.1rem, 5.4vw, 4.25rem);
+  --fs-h3: clamp(1.2rem, 2vw, 1.45rem);
+  --fs-lead: clamp(1.05rem, 1.7vw, 1.3rem);
+}
+
+[data-theme='dark'] {
+  --bg: #000;
+  --fg: #fff;
+  --muted: rgba(255, 255, 255, 0.72);
+  --line: rgba(255, 255, 255, 0.16);
+  --surface: #111;
+  --accent: var(--red);
+  --label: #fff;
+  --focus: #fff;
+}
+
+[data-theme='light'] {
+  --bg: #fff;
+  --fg: #0a0a0a;
+  --muted: #4a4a4a;
+  --line: rgba(0, 0, 0, 0.14);
+  --surface: #f2f2f2;
+  --accent: var(--red);
+  --label: var(--red-ink);
+  --focus: #000;
+}
+
+[data-theme='paper'] {
+  --bg: #f2f2f2;
+  --fg: #0a0a0a;
+  --muted: #4a4a4a;
+  --line: rgba(0, 0, 0, 0.14);
+  --surface: #fff;
+  --accent: var(--red);
+  --label: var(--red-ink);
+  --focus: #000;
+}
+
+[data-theme='red'] {
+  --bg: #ed0028;
+  --fg: #fff;
+  --muted: #fff;
+  --line: rgba(255, 255, 255, 0.45);
+  --surface: rgba(0, 0, 0, 0.14);
+  --accent: #000;
+  --label: #fff;
+  --focus: #fff;
+}

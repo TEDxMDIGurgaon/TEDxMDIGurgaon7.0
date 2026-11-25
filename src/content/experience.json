@@ -1,0 +1,12 @@
+{
+  "label": "The experience",
+  "title": "More than a day of talks.",
+  "items": [
+    { "icon": "mic", "title": "Live talks", "text": "Speakers from business, sport, art and public life share one idea each." },
+    { "icon": "chat", "title": "Open Q&A", "text": "Each talk is followed by questions from the audience." },
+    { "icon": "users", "title": "Panels", "text": "Conversations where speakers meet and disagree well." },
+    { "icon": "spark", "title": "Interactive moments", "text": "Moments built to make the audience part of the day." },
+    { "icon": "coffee", "title": "Networking", "text": "Time between sessions to meet speakers, students and professionals." },
+    { "icon": "idea", "title": "Ideas that stay", "text": "Every talk is recorded and shared on the TEDx YouTube channel." }
+  ]
+}

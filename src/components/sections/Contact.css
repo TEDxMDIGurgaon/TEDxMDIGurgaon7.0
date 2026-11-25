@@ -1,0 +1,13 @@
+.contact {
+  border-top: 1px solid var(--line);
+}
+
+.contact .lead {
+  margin-bottom: 2.25rem;
+}
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}

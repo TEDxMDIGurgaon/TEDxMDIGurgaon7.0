@@ -1,0 +1,72 @@
+[
+  {
+    "number": "1.0",
+    "year": 2021,
+    "date": "February 2021",
+    "theme": "Thought Leaders & Change Masters",
+    "note": "Our first edition, held online.",
+    "speakers": []
+  },
+  {
+    "number": "2.0",
+    "year": 2022,
+    "date": "February 2022",
+    "theme": "Dare to Dream in a Post-Pandemic World",
+    "note": "Held on the library greens at MDI Gurgaon.",
+    "speakers": []
+  },
+  {
+    "number": "3.0",
+    "year": 2023,
+    "date": "March 2023",
+    "theme": "Power of Believing",
+    "note": "",
+    "speakers": []
+  },
+  {
+    "number": "4.0",
+    "year": 2024,
+    "date": "August 2024",
+    "theme": "Voices of Change",
+    "note": "Embracing the shift.",
+    "speakers": [
+      { "name": "Ankur Warikoo", "role": "Entrepreneur & Content Creator", "photo": "img/speakers/ankur-warikoo.webp" },
+      { "name": "Major Vandana Sharma", "role": "Indian Army veteran", "photo": "img/speakers/major-vandana-sharma.webp" },
+      { "name": "Awdhesh Singh", "role": "Educator & former IRS officer", "photo": "img/speakers/dr-awdhesh-singh.webp" },
+      { "name": "Akash Gupta", "role": "Co-founder & CEO, Zypp Electric", "photo": "img/speakers/akash-gupta.webp" },
+      { "name": "Anand S", "role": "Co-founder & CEO, Gramener", "photo": "img/speakers/dr-anand-s.webp" },
+      { "name": "Puneet Rao", "role": "Fitness Influencer", "photo": "img/speakers/puneet-rao.webp" },
+      { "name": "Vicky Roy", "role": "Photographer", "photo": "img/speakers/vicky-roy.webp" }
+    ]
+  },
+  {
+    "number": "5.0",
+    "year": 2025,
+    "date": "February 2025",
+    "theme": "Beyond Boundaries",
+    "note": "Breaking barriers, challenging limits, creating impact.",
+    "speakers": [
+      { "name": "Ritwik Bhowmik", "role": "Actor", "photo": "img/speakers/ritwik-bhowmik.webp" },
+      { "name": "Anurag Batra", "role": "Chairman, BusinessWorld", "photo": "img/speakers/anurag-batra.webp" },
+      { "name": "Amit Boni", "role": "Founder & CEO, Ensuredit", "photo": "img/speakers/amit-boni.webp" },
+      { "name": "Girish Aivalli", "role": "CEO, IIC", "photo": "img/speakers/girish-aivalli.webp" },
+      { "name": "Mohit Gang", "role": "CEO, Money Front", "photo": "img/speakers/mohit-gang.webp" },
+      { "name": "Nitin Arora", "role": "Corporate Banker", "photo": "img/speakers/nitin-arora.webp" },
+      { "name": "Shobhit Saraswat", "role": "Rupee Funding", "photo": "img/speakers/shobhit-saraswat.webp" }
+    ]
+  },
+  {
+    "number": "6.0",
+    "year": 2026,
+    "date": "January 2026",
+    "theme": "Metanoia",
+    "note": "Changing the lens.",
+    "speakers": [
+      { "name": "Sangeeta Sindhi Bahl", "role": "Mountaineer & Entrepreneur", "photo": "img/speakers/sangeeta-sidhi-bahl.webp" },
+      { "name": "Rinima Borah", "role": "Fashion entrepreneur & creator", "photo": "img/speakers/rinima-borah.webp" },
+      { "name": "Lakshmi Rana", "role": "Supermodel & entrepreneur", "photo": "img/speakers/laxmi-rana.webp" },
+      { "name": "Dr. Dheeraj Dogra", "role": "Global retail & real-estate leader", "photo": "img/speakers/dheeraj-dogra.webp" },
+      { "name": "Suparna Sarkar", "role": "Motorcycle instructor, founder of STAR Academy", "photo": "img/speakers/suparna-sarkar.webp" }
+    ]
+  }
+]

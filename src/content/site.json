@@ -1,0 +1,138 @@
+{
+  "name": "TEDxMDIGurgaon",
+  "edition": "TEDx7.0",
+  "url": "https://www.tedxmdigurgaon.in",
+  "theme": {
+    "name": "Meraki",
+    "tagline": "Put your soul into it."
+  },
+  "youtube": {
+    "channelUrl": "https://www.youtube.com/@TEDx/search?query=MDIGurgaon"
+  },
+  "descriptor": "x = independently organized TED event",
+  "licenseLine": "This independent TEDx event is operated under license from TED.",
+  "date": {
+    "label": "Date to be announced"
+  },
+  "venue": {
+    "label": "MDI Gurgaon",
+    "address": "Mehrauli Road, Block C, Sukhrali, Sector 17, Gurugram, Haryana 122007",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Management+Development+Institute+Gurgaon"
+  },
+  "contact": {
+    "email": "tedx@mdi.ac.in",
+    "phoneLabel": "+91 70389 94131",
+    "phoneHref": "+917038994131"
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/tedxmdigurgaon",
+      "icon": "instagram"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/company/tedxmdi/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Facebook",
+      "href": "https://www.facebook.com/TEDxMDIG/",
+      "icon": "facebook"
+    }
+  ],
+  "waitlist": {
+    "url": "",
+    "subject": "TEDx7.0 waitlist",
+    "body": "Hi TEDxMDIGurgaon team,\n\nPlease add me to the TEDx7.0 waitlist.\n\nName:\nOrganisation / college:\n\nThank you!"
+  },
+  "nav": [
+    {
+      "label": "Theme",
+      "target": "theme"
+    },
+    {
+      "label": "About",
+      "target": "about"
+    },
+    {
+      "label": "Speakers",
+      "target": "speakers"
+    },
+    {
+      "label": "Memories",
+      "target": "memories"
+    },
+    {
+      "label": "Team",
+      "target": "team"
+    },
+    {
+      "label": "FAQ",
+      "target": "faq"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hero",
+      "enabled": true
+    },
+    {
+      "id": "story",
+      "enabled": true
+    },
+    {
+      "id": "theme",
+      "enabled": true
+    },
+    {
+      "id": "why",
+      "enabled": true
+    },
+    {
+      "id": "about",
+      "enabled": true
+    },
+    {
+      "id": "speakers",
+      "enabled": true
+    },
+    {
+      "id": "past",
+      "enabled": true
+    },
+    {
+      "id": "experience",
+      "enabled": true
+    },
+    {
+      "id": "stats",
+      "enabled": true
+    },
+    {
+      "id": "memories",
+      "enabled": true
+    },
+    {
+      "id": "waitlist",
+      "enabled": true
+    },
+    {
+      "id": "team",
+      "enabled": true
+    },
+    {
+      "id": "faq",
+      "enabled": true
+    },
+    {
+      "id": "contact",
+      "enabled": true
+    }
+  ],
+  "brochureUrl": "https://mdi.ac.in/resources/admin_uploads/media/1727950902MDI-Gurgaon-hosts-4th-edition-of-TEDx_-A-Celebration-of-Change--Innovation--and-Inspiring-Journeys--2---1-.pdf",
+  "credit": {
+    "label": "Created by IT",
+    "href": "https://www.linkedin.com/in/tripathi-ishan/"
+  }
+}

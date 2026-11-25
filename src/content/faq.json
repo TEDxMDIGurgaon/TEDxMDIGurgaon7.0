@@ -1,0 +1,42 @@
+{
+  "label": "FAQ",
+  "title": "Questions, answered.",
+  "items": [
+    {
+      "q": "What is TEDx?",
+      "a": "TEDx is a programme of independently organised events run by volunteers in their own communities under a free licence from TED. The “x” stands for “independently organized TED event”. TEDx events are not run by TED itself. Learn more about the [TEDx programme](https://www.ted.com/tedx)."
+    },
+    {
+      "q": "What is TEDxMDIGurgaon?",
+      "a": "TEDxMDIGurgaon is the TEDx event of the [Management Development Institute, Gurgaon](https://www.mdi.ac.in), organised entirely by students. We have hosted six editions since 2021. See who has spoken in [Past editions](#past) and meet the [team](#team)."
+    },
+    {
+      "q": "What is the theme of TEDx7.0?",
+      "a": "The theme is {theme}, a Greek word for doing something with soul, creativity, passion and love. It is about leaving a piece of yourself in everything you do. Read more in [The theme](#theme)."
+    },
+    {
+      "q": "When and where is TEDx7.0?",
+      "a": "The date and venue for TEDx7.0 are yet to be announced. Our earlier editions took place on the MDI Gurgaon campus ([view on map]({map})). [Join the waitlist](#waitlist) and we will email you as soon as details are final."
+    },
+    {
+      "q": "How can I attend?",
+      "a": "Registration has not opened yet. [Join the waitlist](#waitlist) and we will contact you first when it does. You can also follow us on [Instagram]({instagram}) and [LinkedIn]({linkedin}) for updates."
+    },
+    {
+      "q": "Who are the speakers for TEDx7.0?",
+      "a": "The TEDx7.0 speakers are yet to be announced. We will reveal them in the [Speakers](#speakers) section and on our social channels. In the meantime, see our [past speakers](#past)."
+    },
+    {
+      "q": "Can I speak, sponsor or volunteer?",
+      "a": "Yes. Email us at [{email}](mailto:{email}) with a short note on how you would like to be involved: speaker nominations, sponsorship and partnerships, or volunteering. Please include your name, organisation and a way to reach you."
+    },
+    {
+      "q": "Can I watch past talks online?",
+      "a": "Yes. Our talks are published on the TEDx YouTube channel: [watch TEDxMDIGurgaon talks]({youtube}). A featured talk is also available in [Memories](#memories)."
+    },
+    {
+      "q": "How can I contact the team?",
+      "a": "Write to [{email}](mailto:{email}) or call [{phone}](tel:{phoneHref}). You can also message us on [Instagram]({instagram}), [LinkedIn]({linkedin}) or [Facebook]({facebook})."
+    }
+  ]
+}

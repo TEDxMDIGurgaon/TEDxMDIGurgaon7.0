@@ -1,0 +1,149 @@
+{
+  "label": "The team",
+  "title": "Students who make it happen.",
+  "lead": "TEDxMDIGurgaon is run entirely by volunteers from MDI Gurgaon.",
+  "groups": [
+    {
+      "title": "Team 2026–28",
+      "members": [
+        {
+          "name": "Harsh Kashyap",
+          "photo": "img/team/harsh-kashyap.webp"
+        },
+        {
+          "name": "Tanvi Thakre",
+          "photo": "img/team/tanvi-thakre.webp"
+        },
+        {
+          "name": "Aditya Dhawan",
+          "photo": "img/team/aditya-dhawan.webp"
+        },
+        {
+          "name": "Arya Ramesh",
+          "photo": "img/team/arya-ramesh.webp"
+        },
+        {
+          "name": "Gaurav Lanjekar",
+          "photo": "img/team/gaurav-lanjekar.webp"
+        },
+        {
+          "name": "Ishan Tripathi",
+          "photo": "img/team/ishan-tripathi.webp"
+        },
+        {
+          "name": "Suhani Chadha",
+          "photo": "img/team/suhani-chadha.webp"
+        },
+        {
+          "name": "Vaibhav Kumar Mishra",
+          "photo": "img/team/vaibhav-kumar-mishra.webp"
+        },
+        {
+          "name": "Harshit Raju",
+          "photo": "img/team/harshit-raju.webp"
+        },
+        {
+          "name": "Kabilan Venkatesh",
+          "photo": "img/team/kabilan-venkatesh.webp"
+        },
+        {
+          "name": "Vaishnavi Sabale",
+          "photo": "img/team/vaishnavi-sable.webp"
+        },
+        {
+          "name": "Ishaan Dogra",
+          "photo": "img/team/ishaan-dogra.webp"
+        },
+        {
+          "name": "Vinayak Khandelwal",
+          "photo": "img/team/vinayak-khandelwal.webp"
+        },
+        {
+          "name": "Oishika Bhattacharya",
+          "photo": "img/team/oishika-bhattacharya.webp"
+        },
+        {
+          "name": "Nishant Kashyap",
+          "photo": "img/team/nishant-kashyap.webp"
+        },
+        {
+          "name": "Divya Sivaram",
+          "photo": "img/team/divya-sivaram.webp"
+        },
+        {
+          "name": "Naman Jethani",
+          "photo": "img/team/naman-jethani.webp"
+        },
+        {
+          "name": "Pritosh",
+          "photo": "img/team/pritosh.webp"
+        },
+        {
+          "name": "Pratyaksha Upadhyay",
+          "photo": "img/team/pratyaksha-upadhyay.webp"
+        },
+        {
+          "name": "Anushree Trivedi",
+          "photo": "img/team/anushree-trivedi.webp"
+        }
+      ]
+    },
+    {
+      "title": "Team 2025–27",
+      "members": [
+        {
+          "name": "Tarun",
+          "photo": "img/team/tarun.webp"
+        },
+        {
+          "name": "Naman",
+          "photo": "img/team/naman.webp"
+        },
+        {
+          "name": "Anushka",
+          "photo": "img/team/anushka.webp"
+        },
+        {
+          "name": "Bibhankar",
+          "photo": "img/team/bibhankar.webp"
+        },
+        {
+          "name": "Chris",
+          "photo": "img/team/chris.webp"
+        },
+        {
+          "name": "Gaurang",
+          "photo": "img/team/gaurang.webp"
+        },
+        {
+          "name": "Mayank",
+          "photo": "img/team/mayank.webp"
+        },
+        {
+          "name": "Nishtha",
+          "photo": "img/team/nishtha.webp"
+        },
+        {
+          "name": "Rishabh",
+          "photo": "img/team/rishabh.webp"
+        },
+        {
+          "name": "Saanvi",
+          "photo": "img/team/saanvi.webp"
+        },
+        {
+          "name": "Tirth",
+          "photo": "img/team/tirth.webp"
+        },
+        {
+          "name": "Zoya",
+          "photo": "img/team/zoya.webp"
+        },
+        {
+          "name": "Yagyant",
+          "photo": "img/team/yagyant.webp"
+        }
+      ]
+    }
+  ]
+}

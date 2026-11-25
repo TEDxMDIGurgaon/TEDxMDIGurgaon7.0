@@ -1,0 +1,53 @@
+{
+  "_about": "Not used by the site. Copy entries into the speakers array of speakers.json when speakers are confirmed. Placeholder profiles; verify before publishing.",
+  "speakers": [
+    {
+      "name": "Nikhil Kamath",
+      "role": "Co-founder, Zerodha and True Beacon",
+      "bio": "Entrepreneur and investor who co-founded Zerodha, one of India’s largest retail brokers.",
+      "featured": true
+    },
+    {
+      "name": "Pratyush Kumar",
+      "role": "Co-founder, Sarvam AI",
+      "bio": "AI researcher turned founder, building AI for India’s languages.",
+      "featured": true
+    },
+    {
+      "name": "Peyush Bansal",
+      "role": "Co-founder & CEO, Lenskart",
+      "bio": "Built Lenskart into one of India’s best-known eyewear brands.",
+      "featured": true
+    },
+    {
+      "name": "Sonam Wangchuk",
+      "role": "Engineer, educator & founder, HIAL Ladakh",
+      "bio": "Education reformer from Ladakh, known for the ice stupa and for SECMOL.",
+      "featured": true
+    },
+    {
+      "name": "Raghuram Rajan",
+      "role": "Economist · Professor, Chicago Booth",
+      "bio": "Economist and author who served as the 23rd Governor of the Reserve Bank of India.",
+      "featured": true
+    },
+    {
+      "name": "Ashok Biyani",
+      "role": "Business leader",
+      "bio": "Entrepreneur with decades of experience in Indian business.",
+      "featured": false
+    },
+    {
+      "name": "Harish Hande",
+      "role": "Founder, SELCO India",
+      "bio": "Pioneer of solar energy access for rural India and Ramon Magsaysay Award laureate.",
+      "featured": false
+    },
+    {
+      "name": "Kunal Shah",
+      "role": "Founder, CRED",
+      "bio": "Serial entrepreneur who founded FreeCharge before CRED.",
+      "featured": false
+    }
+  ]
+}

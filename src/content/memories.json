@@ -1,0 +1,181 @@
+{
+  "label": "Memories",
+  "title": "Moments from our stage.",
+  "videosTitle": "Talks worth watching again",
+  "videos": [
+    {
+      "id": "-RbjeFzRKJQ",
+      "start": 0,
+      "title": "Embracing Your Boundaries & Finding Your Strength",
+      "speaker": "Ritwik Bhowmik",
+      "edition": "TEDxMDIGurgaon 5.0",
+      "poster": "img/video/talk-ritwik-bhowmik.webp"
+    },
+    {
+      "id": "P76kFOzsAZY",
+      "start": 0,
+      "title": "Your thoughts are your leader",
+      "speaker": "Grand Master Akshar",
+      "edition": "TEDxMDIGurgaon 1.0",
+      "poster": "img/video/talk-grand-master-akshar.webp"
+    },
+    {
+      "id": "Uv2Bkc2KwfA",
+      "start": 0,
+      "title": "Surviving Crises: Investing Lessons from 2008 & more",
+      "speaker": "Mohit Gang",
+      "edition": "TEDxMDIGurgaon 5.0",
+      "poster": "img/video/talk-mohit-gang.webp"
+    },
+    {
+      "id": "eNrOgbbCgJU",
+      "start": 0,
+      "title": "Addressing TEDxMDI Gurgaon",
+      "speaker": "Nitin Gadkari",
+      "edition": "TEDxMDIGurgaon 1.0 · February 2021",
+      "poster": "img/video/talk-nitin-gadkari.webp",
+      "embeddable": false
+    },
+    {
+      "id": "ASR12A379fA",
+      "start": 0,
+      "title": "Focus, Learn, Grow and Enjoy",
+      "speaker": "Arokiaswamy Velumani",
+      "edition": "TEDxMDIGurgaon 1.0",
+      "poster": "img/video/talk-arokiaswamy-velumani.webp"
+    },
+    {
+      "id": "0MENhjSxgdI",
+      "start": 0,
+      "title": "Last 195 Meters: The puzzle of motivation",
+      "speaker": "Deependra Singh Sengar",
+      "edition": "TEDxMDIGurgaon 1.0",
+      "poster": "img/video/talk-deependra-singh-sengar.webp"
+    },
+    {
+      "id": "6QHRose7v0Y",
+      "start": 0,
+      "title": "Exploring & succeeding at an unconventional business",
+      "speaker": "Praful Billore",
+      "edition": "TEDxMDIGurgaon 1.0",
+      "poster": "img/video/talk-praful-billore.webp"
+    },
+    {
+      "id": "pWonq_RzyuY",
+      "start": 0,
+      "title": "We fail only when we give up",
+      "speaker": "Shaine Soni",
+      "edition": "TEDxMDIGurgaon 1.0",
+      "poster": "img/video/talk-shaine-soni.webp"
+    },
+    {
+      "id": "z1XRXYOFakY",
+      "start": 0,
+      "title": "From Belief to Triumph: Embracing Courage and Defying Odds",
+      "speaker": "Virat Chirania",
+      "edition": "TEDxMDIGurgaon 3.0",
+      "poster": "img/video/talk-virat-chirania.webp"
+    },
+    {
+      "id": "vDZmVg7MtcY",
+      "start": 0,
+      "title": "Beyond Brick and Mortar",
+      "speaker": "Dr. Dheeraj Dogra",
+      "edition": "TEDxMDIGurgaon 6.0",
+      "poster": "img/video/talk-dheeraj-dogra.webp"
+    },
+    {
+      "id": "2MrI3jm_HE0",
+      "start": 0,
+      "title": "From Rejection to Reinvention: A Journey of Growth",
+      "speaker": "Girish Aivalli",
+      "edition": "TEDxMDIGurgaon 5.0",
+      "poster": "img/video/talk-girish-aivalli.webp"
+    },
+    {
+      "id": "0xKkEdv55Q0",
+      "start": 0,
+      "title": "The Peak of Possibility: Scaling Your Internal Everest",
+      "speaker": "Sangeeta Sindhi Bahl",
+      "edition": "TEDxMDIGurgaon 6.0",
+      "poster": "img/video/talk-sangeeta-sindhi-bahl.webp"
+    },
+    {
+      "id": "xxMEmD8IMwY",
+      "start": 0,
+      "title": "Serendipity: The Power of Happy Accidents",
+      "speaker": "Anurag Batra",
+      "edition": "TEDxMDIGurgaon 5.0",
+      "poster": "img/video/talk-anurag-batra.webp"
+    }
+  ],
+  "photos": [
+    {
+      "src": "img/gallery/event-05.webp",
+      "w": 1200,
+      "h": 800,
+      "alt": "A speaker on stage beneath the large red TEDx MDI Gurgaon letters",
+      "caption": "On stage"
+    },
+    {
+      "src": "img/gallery/event-10.webp",
+      "w": 1200,
+      "h": 800,
+      "alt": "The organising team on stage in front of the TEDxMDIGurgaon backdrop",
+      "caption": "TEDx5.0 · Beyond Boundaries"
+    },
+    {
+      "src": "img/gallery/event-07.webp",
+      "w": 853,
+      "h": 1280,
+      "alt": "Actor Ritwik Bhowmik speaking on stage under a slide with his name",
+      "caption": "Ritwik Bhowmik · TEDx5.0"
+    },
+    {
+      "src": "img/gallery/event-04.webp",
+      "w": 984,
+      "h": 656,
+      "alt": "A speaker mid-talk in front of the TEDxMDIGurgaon sign",
+      "caption": "Mid-talk"
+    },
+    {
+      "src": "img/gallery/event-08.webp",
+      "w": 1200,
+      "h": 800,
+      "alt": "Speakers and organisers holding gifts after a session",
+      "caption": "With our guests"
+    },
+    {
+      "src": "img/gallery/event-09.webp",
+      "w": 1040,
+      "h": 780,
+      "alt": "A speaker on stage beside a TEDx banner and a presentation screen",
+      "caption": "On stage"
+    },
+    {
+      "src": "img/gallery/event-01.webp",
+      "w": 1000,
+      "h": 667,
+      "alt": "The organising team gathered on the MDI lawn in the evening",
+      "caption": "The team on campus"
+    },
+    {
+      "src": "img/gallery/event-02.webp",
+      "w": 1000,
+      "h": 667,
+      "alt": "The organising team standing together on the MDI Gurgaon lawn",
+      "caption": "Together on the lawn"
+    },
+    {
+      "src": "img/gallery/event-06.webp",
+      "w": 1200,
+      "h": 800,
+      "alt": "The organising team in formal wear posing indoors",
+      "caption": "The organising team"
+    }
+  ],
+  "moreTalks": {
+    "label": "More talks on the TEDx YouTube channel"
+  },
+  "videosText": "Every talk we host is recorded and shared online, so the ideas keep travelling after the day ends."
+}

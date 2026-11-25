@@ -1,0 +1,21 @@
+{
+  "headline": ["Put your *soul*", "into it."],
+  "quote": {
+    "lead": "To do something with",
+    "emphasis": "soul, creativity and love.",
+    "tail": "To leave a piece of yourself in everything you do.",
+    "author": "Meraki",
+    "source": "from the Greek μεράκι"
+  },
+  "video": {
+    "id": "0xKkEdv55Q0",
+    "start": 850,
+    "loopSeconds": 10,
+    "poster": "img/video/talk-sangeeta-sindhi-bahl.webp",
+    "title": "The Peak of Possibility: Scaling Your Internal Everest",
+    "speaker": "Sangeeta Sindhi Bahl",
+    "edition": "TEDx6.0 · Metanoia"
+  },
+  "primaryCta": { "label": "Explore the theme", "target": "theme" },
+  "secondaryCta": { "label": "Join the waitlist", "target": "waitlist" }
+}

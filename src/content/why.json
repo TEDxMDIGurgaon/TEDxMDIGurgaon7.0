@@ -1,0 +1,12 @@
+{
+  "label": "Why this matters",
+  "statements": [
+    { "text": "Anyone can do the work.", "tone": "muted" },
+    { "text": "Few put themselves into it.", "tone": "strong" },
+    { "text": "The extraordinary begins with intention.", "tone": "strong" }
+  ],
+  "swaps": [
+    { "out": "Going through the motions.", "in": "Putting in your soul." },
+    { "out": "Doing it for show.", "in": "Doing it with love." }
+  ]
+}

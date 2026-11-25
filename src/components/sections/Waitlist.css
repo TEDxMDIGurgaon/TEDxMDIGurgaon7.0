@@ -1,0 +1,20 @@
+.waitlist__title {
+  font-size: var(--fs-display);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+
+.waitlist .lead {
+  color: #fff;
+}
+
+.waitlist__cta {
+  margin-top: 2.25rem;
+}
+
+.waitlist__note {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,18 @@
+{
+  "label": "About",
+  "headline": "Ideas worth spreading, from a campus that asks questions.",
+  "blocks": [
+    {
+      "title": "About TED",
+      "body": "TED is a global platform dedicated to spreading ideas through short, powerful talks. Founded in 1984 by Richard Saul Wurman and Harry Marks, it began as a conference on Technology, Entertainment and Design and now covers science, business and global issues, reaching millions of people worldwide."
+    },
+    {
+      "title": "About TEDx",
+      "body": "TEDx is a programme of independently organised events, run under licence from TED by volunteers in their own communities. Each event combines live speakers and ideas worth discussing, creating a local space for curiosity, creativity and conversation."
+    },
+    {
+      "title": "About TEDxMDIGurgaon",
+      "body": "TEDxMDIGurgaon is organised by students of the Management Development Institute, Gurgaon. Since 2021 it has hosted six editions, bringing founders, artists, athletes, leaders and changemakers to campus for talks that are each followed by an open Q&A."
+    }
+  ]
+}

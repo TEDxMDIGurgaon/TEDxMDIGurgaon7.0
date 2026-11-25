@@ -1,0 +1,53 @@
+.past {
+  margin-top: 1.5rem;
+}
+
+.past__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.past__editions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.past__meta {
+  margin: 1.25rem 0 1rem;
+  color: var(--muted);
+}
+
+.past__theme {
+  font-size: clamp(1.6rem, 3.4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--fg);
+}
+
+/* One row that scrolls sideways; each card snaps to the left edge. */
+.past__track {
+  --card-w: clamp(150px, 15vw, 210px);
+  position: relative; /* lets the script measure each card from the start of the row */
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.past__track::-webkit-scrollbar {
+  display: none;
+}
+
+.past__track > li {
+  flex: 0 0 var(--card-w);
+  scroll-snap-align: start;
+}
+
+.past__track .speaker__name {
+  font-size: 1.05rem;
+}

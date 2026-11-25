@@ -1,0 +1,163 @@
+.speakers__grid {
+  display: grid;
+  gap: clamp(1.5rem, 3vw, 2.5rem) clamp(1rem, 2vw, 1.75rem);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+}
+
+.speakers__grid--featured {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+
+.speakers__grid--more {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+  border-top: 1px solid var(--line);
+}
+
+/* "Yet to be announced" state: heading and a big interactive x, all centred */
+.speakers--teaser .section-head {
+  text-align: center;
+}
+
+.speakers--teaser .eyebrow::after {
+  content: '';
+  width: 2rem;
+  height: 2px;
+  background: currentColor;
+}
+
+.teaser {
+  display: flex;
+  margin-top: 1.25rem;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+
+.teaser__x {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(8rem, 33svh, 15rem);
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 30%, #3a0010 0%, #000 72%);
+  color: var(--red);
+  box-shadow:
+    0 0 0 clamp(6px, 1.2svh, 10px) rgba(237, 0, 40, 0.08),
+    0 0 80px rgba(237, 0, 40, 0.3);
+  transition:
+    background-color 0.4s,
+    color 0.4s,
+    transform 0.5s var(--ease);
+}
+
+.teaser__x svg {
+  display: block;
+  width: 48%;
+  height: 48%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 8;
+  stroke-linecap: round;
+  transition: transform 0.6s var(--ease);
+}
+
+/* Slowly turning dashed ring and a soft pulse around the button */
+.teaser__x::before,
+.teaser__x::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.teaser__x::before {
+  inset: -1.1rem;
+  border: 1.5px dashed rgba(237, 0, 40, 0.6);
+  animation: teaser-spin 40s linear infinite;
+}
+
+.teaser__x::after {
+  inset: -1px;
+  border: 1.5px solid var(--red);
+  animation: teaser-pulse 3s var(--ease) infinite;
+}
+
+.teaser__x:hover,
+.teaser__x.is-open {
+  background: var(--red);
+  color: #fff;
+}
+
+.teaser__x:hover {
+  transform: scale(1.04);
+}
+
+.teaser__x:hover svg {
+  transform: rotate(90deg);
+}
+
+.teaser__x.is-open::after {
+  animation: none;
+  opacity: 0;
+}
+
+@keyframes teaser-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes teaser-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+
+  to {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+.teaser__hint {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Hint and message share one slot, so opening it moves nothing */
+.teaser__caption {
+  min-height: 5.5rem;
+  color: var(--muted);
+}
+
+.teaser__caption > * {
+  animation: teaser-in 0.5s var(--ease);
+}
+
+@keyframes teaser-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+.teaser__title {
+  margin-bottom: 0.5rem;
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--fg);
+}
+
+.teaser__caption a {
+  color: #fff;
+  font-weight: 600;
+}
