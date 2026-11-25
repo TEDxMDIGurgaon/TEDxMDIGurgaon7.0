@@ -1,16 +1,16 @@
 import waitlist from '../../content/waitlist.json'
 import site from '../../lib/site'
-import { mailto } from '../../lib/asset'
 import Section from '../ui/Section'
 import Button from '../ui/Button'
 import Reveal from '../ui/Reveal'
 import RichText from '../ui/RichText'
+import { useContactForm } from '../ui/ContactForm'
 import './Waitlist.css'
 
-// Uses waitlist.url from site.json (for example a Google Form) when set; otherwise opens a pre-filled email.
+// Uses waitlist.url from site.json (for example a Google Form) when set; otherwise opens the contact form.
 export default function Waitlist() {
-  const { url, subject, body } = site.waitlist
-  const href = url || mailto(site.contact.email, subject, body)
+  const form = useContactForm()
+  const { url } = site.waitlist
 
   return (
     <Section id="waitlist" theme="red" label={waitlist.label} labelledBy="waitlist-title" className="waitlist">
@@ -20,12 +20,18 @@ export default function Waitlist() {
         </h2>
         <p className="lead">{waitlist.text}</p>
         <div className="waitlist__cta">
-          <Button href={href} icon="arrow" external={Boolean(url)}>
-            {waitlist.cta}
-          </Button>
+          {url ? (
+            <Button href={url} icon="arrow" external>
+              {waitlist.cta}
+            </Button>
+          ) : (
+            <Button icon="arrow" onClick={() => form.open('waitlist')}>
+              {waitlist.cta}
+            </Button>
+          )}
         </div>
         <p className="waitlist__note">
-          <RichText>{waitlist.note}</RichText>
+          <RichText mailIntent="waitlist">{waitlist.note}</RichText>
         </p>
       </Reveal>
     </Section>

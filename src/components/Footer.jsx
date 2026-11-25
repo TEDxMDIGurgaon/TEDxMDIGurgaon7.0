@@ -1,9 +1,11 @@
 import site from '../lib/site'
 import Logo from './ui/Logo'
 import Icon from './ui/Icon'
+import { useContactForm } from './ui/ContactForm'
 import './Footer.css'
 
 export default function Footer() {
+  const form = useContactForm()
   const { contact, venue, socials } = site
 
   return (
@@ -25,9 +27,9 @@ export default function Footer() {
         </div>
 
         <address className="footer__contact">
-          <a href={`mailto:${contact.email}`}>
+          <button type="button" onClick={() => form.open('enquiry')}>
             <Icon name="mail" /> {contact.email}
-          </a>
+          </button>
           <a href={`tel:${contact.phoneHref}`}>
             <Icon name="phone" /> {contact.phoneLabel}
           </a>

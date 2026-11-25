@@ -44,13 +44,15 @@
   color: var(--muted);
 }
 
-.faq__item a {
+.faq__item a,
+.faq__item .inline-link {
   color: var(--red-ink);
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
-.faq__item a:hover {
+.faq__item a:hover,
+.faq__item .inline-link:hover {
   text-decoration-thickness: 2px;
 }

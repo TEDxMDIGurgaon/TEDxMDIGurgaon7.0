@@ -71,6 +71,7 @@
 .theme__edition--next {
   background: #000;
   border-color: #000;
+  color: #fff;
 }
 
 .theme__pillars {
@@ -84,12 +85,4 @@
 
 .theme__pillars strong {
   font-weight: 800;
-}
-
-.theme__closing {
-  max-width: 36ch;
-  margin-top: clamp(2.5rem, 6vw, 4rem);
-  font-size: clamp(1.3rem, 2.6vw, 1.9rem);
-  font-weight: 700;
-  line-height: 1.25;
 }

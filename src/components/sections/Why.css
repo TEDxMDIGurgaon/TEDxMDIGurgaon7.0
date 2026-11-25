@@ -13,7 +13,7 @@
 }
 
 .why__statement--muted {
-  color: #6b6b6b;
+  color: var(--muted);
 }
 
 .why__swaps {
@@ -35,7 +35,7 @@
 }
 
 .why__out {
-  color: #6b6b6b;
+  color: var(--muted);
   text-decoration: line-through;
   text-decoration-color: var(--red);
   text-decoration-thickness: 0.08em;

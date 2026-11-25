@@ -24,6 +24,11 @@
     "phoneLabel": "+91 70389 94131",
     "phoneHref": "+917038994131"
   },
+  "emailjs": {
+    "publicKey": "NBnr6Nbu-0EKHQCsl",
+    "serviceId": "primary_service",
+    "templateId": "template_6pph3dt"
+  },
   "socials": [
     {
       "label": "Instagram",
@@ -90,15 +95,15 @@
       "enabled": true
     },
     {
+      "id": "past",
+      "enabled": true
+    },
+    {
       "id": "about",
       "enabled": true
     },
     {
       "id": "speakers",
-      "enabled": true
-    },
-    {
-      "id": "past",
       "enabled": true
     },
     {

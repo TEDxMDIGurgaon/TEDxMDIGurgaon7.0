@@ -1,9 +1,11 @@
 import { useRef, useState } from 'react'
 import editions from '../../content/editions.json'
+import theme from '../../content/theme.json'
 import site from '../../lib/site'
 import useAutoplay from '../../hooks/useAutoplay'
 import usePrefersReducedMotion from '../../hooks/usePrefersReducedMotion'
 import Section from '../ui/Section'
+import Reveal from '../ui/Reveal'
 import SlideControls from '../ui/SlideControls'
 import SpeakerCard from '../ui/SpeakerCard'
 import './PastSpeakers.css'
@@ -51,6 +53,26 @@ export default function PastSpeakers() {
 
   return (
     <Section id="past" theme="light" label="Past editions" title="Voices who have stood on our stage.">
+      <div className="theme__journey">
+        <Reveal>
+          <h3 className="theme__sub">{theme.journeyLabel}</h3>
+        </Reveal>
+        <ol className="theme__editions">
+          {editions.map((edition, index) => (
+            <Reveal as="li" key={edition.number} delay={index * 70} className="theme__edition">
+              <span className="theme__num">{edition.number}</span>
+              <span className="theme__year">{edition.year}</span>
+              <span className="theme__name">{edition.theme}</span>
+            </Reveal>
+          ))}
+          <Reveal as="li" delay={editions.length * 70} className="theme__edition theme__edition--next">
+            <span className="theme__num">7.0</span>
+            <span className="theme__year">{site.date.label}</span>
+            <span className="theme__name">{site.theme.name}</span>
+          </Reveal>
+        </ol>
+      </div>
+
       <div ref={root} className="past" {...autoplay.pauseProps}>
         <div className="past__bar">
           <div className="past__editions" role="group" aria-label="Jump to an edition">

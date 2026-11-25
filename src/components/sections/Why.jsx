@@ -5,7 +5,7 @@ import './Why.css'
 
 export default function Why() {
   return (
-    <Section id="why" theme="light" label={why.label} labelledBy="why-heading">
+    <Section id="why" theme="dark" label={why.label} labelledBy="why-heading">
       <h2 id="why-heading" className="sr-only">
         {why.label}
       </h2>

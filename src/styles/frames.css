@@ -51,20 +51,24 @@
   }
 
   .theme__journey {
-    margin-top: var(--gap);
+    margin-top: 0;
   }
 
   .theme__sub {
-    margin-bottom: 1rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .theme__edition {
+    padding: 0.7rem 0.85rem;
+  }
+
+  .theme__num {
+    font-size: clamp(1.2rem, 3svh, 1.9rem);
   }
 
   .theme__pillars {
-    margin-top: 0;
-    font-size: clamp(1.7rem, min(4.6vw, 7svh), 3.4rem);
-  }
-
-  .theme__closing {
     margin-top: var(--gap);
+    font-size: clamp(1.35rem, min(3.2vw, 4.6svh), 2.6rem);
   }
 
   /* Why this matters */
@@ -102,6 +106,46 @@
 
   .past__track .speaker__media {
     height: clamp(110px, 20svh, 340px);
+  }
+
+  /* The past frame holds the edition timeline and the speaker row. Tighten both on shorter screens. */
+  @media (max-height: 820px) {
+    .theme__tagline {
+      margin-top: 0.35rem;
+    }
+
+    .theme__pillars {
+      margin-top: 0.7rem;
+    }
+
+    #past .theme__edition {
+      padding: 0.4rem 0.55rem;
+    }
+
+    #past .theme__num {
+      font-size: 1.15rem;
+    }
+
+    #past .theme__name {
+      margin-top: 0.15rem;
+      font-size: 0.78rem;
+    }
+
+    #past .past {
+      margin-top: 0.7rem;
+    }
+
+    #past .past__meta {
+      margin-block: 0.4rem 0.3rem;
+    }
+
+    #past .past__theme {
+      font-size: 1.35rem;
+    }
+
+    .past__track .speaker__media {
+      height: clamp(72px, 12svh, 120px);
+    }
   }
 
   /* Memories: the talk video never grows taller than the screen allows */
