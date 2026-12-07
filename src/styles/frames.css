@@ -105,7 +105,8 @@
   }
 
   .past__track .speaker__media {
-    height: clamp(110px, 20svh, 340px);
+    aspect-ratio: 4 / 5;
+    height: auto;
   }
 
   /* The past frame holds the edition timeline and the speaker row. Tighten both on shorter screens. */
@@ -143,8 +144,8 @@
       font-size: 1.35rem;
     }
 
-    .past__track .speaker__media {
-      height: clamp(72px, 12svh, 120px);
+    .past__track {
+      --card-w: clamp(148px, 24svh, 200px);
     }
   }
 

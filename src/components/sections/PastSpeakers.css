@@ -30,7 +30,7 @@
 
 /* One row that scrolls sideways; each card snaps to the left edge. */
 .past__track {
-  --card-w: clamp(150px, 15vw, 210px);
+  --card-w: clamp(170px, 16vw, 230px);
   position: relative; /* lets the script measure each card from the start of the row */
   display: flex;
   gap: 1.25rem;
@@ -48,6 +48,40 @@
   scroll-snap-align: start;
 }
 
+.past__track .speaker {
+  position: relative;
+}
+
+/* The caption sits on the photo, so the portrait can stay 4:5 without a text block underneath. */
+.past__track .speaker__copy {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1;
+  padding: 1.6rem 0.7rem 0.65rem;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.5) 55%, transparent 100%);
+  color: #fff;
+}
+
+.past__track .speaker__tag,
 .past__track .speaker__name {
-  font-size: 1.05rem;
+  color: #fff;
+}
+
+.past__track .speaker__tag {
+  margin-bottom: 0.1rem;
+  font-size: 0.68rem;
+}
+
+.past__track .speaker__name {
+  font-size: 0.98rem;
+  line-height: 1.15;
+}
+
+.past__track .speaker__role {
+  margin-top: 0.1rem;
+  font-size: 0.78rem;
+  line-height: 1.25;
+  color: rgba(255, 255, 255, 0.82);
 }

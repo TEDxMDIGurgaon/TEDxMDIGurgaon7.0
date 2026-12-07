@@ -13,7 +13,7 @@ export default function SpeakerCard({ name, role, bio, photo, tag }) {
           <Monogram name={name} />
         )}
       </div>
-      <div>
+      <div className="speaker__copy">
         {tag && <p className="speaker__tag">{tag}</p>}
         <h3 className="speaker__name">{name}</h3>
         <p className="speaker__role">{titleCase(role)}</p>
