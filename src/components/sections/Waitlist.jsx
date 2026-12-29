@@ -3,7 +3,6 @@ import site from '../../lib/site'
 import Section from '../ui/Section'
 import Button from '../ui/Button'
 import Reveal from '../ui/Reveal'
-import RichText from '../ui/RichText'
 import { useContactForm } from '../ui/ContactForm'
 import './Waitlist.css'
 
@@ -30,9 +29,6 @@ export default function Waitlist() {
             </Button>
           )}
         </div>
-        <p className="waitlist__note">
-          <RichText mailIntent="waitlist">{waitlist.note}</RichText>
-        </p>
       </Reveal>
     </Section>
   )

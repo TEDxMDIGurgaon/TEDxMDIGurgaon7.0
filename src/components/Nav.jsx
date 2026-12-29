@@ -48,7 +48,7 @@ export default function Nav() {
           ))}
           {isEnabled('waitlist') && (
             <a className="btn btn--primary nav__cta" href="#waitlist" onClick={close}>
-              Join the waitlist
+              Register now
             </a>
           )}
         </nav>

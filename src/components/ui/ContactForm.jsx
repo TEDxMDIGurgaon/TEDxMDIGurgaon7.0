@@ -11,7 +11,7 @@ export const useContactForm = () => useContext(FormContext)
 
 const copy = {
   waitlist: {
-    title: 'Join the waitlist',
+    title: 'Register now',
     text: waitlist.text,
     messageLabel: 'Note',
     messageRequired: false,

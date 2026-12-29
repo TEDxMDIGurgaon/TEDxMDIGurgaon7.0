@@ -17,5 +17,5 @@
     "edition": "TEDx6.0 · Metanoia"
   },
   "primaryCta": { "label": "Explore the theme", "target": "theme" },
-  "secondaryCta": { "label": "Join the waitlist", "target": "waitlist" }
+  "secondaryCta": { "label": "Register now", "target": "waitlist" }
 }

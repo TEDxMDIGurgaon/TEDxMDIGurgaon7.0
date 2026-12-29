@@ -14,7 +14,7 @@
   border-top: 1px solid var(--line);
 }
 
-/* "Yet to be announced" state: heading and a big interactive x, all centred */
+/* Event teaser: heading and a big interactive x, all centred */
 .speakers--teaser .section-head {
   text-align: center;
 }
@@ -132,32 +132,128 @@
   color: var(--muted);
 }
 
-/* Hint and message share one slot, so opening it moves nothing */
-.teaser__caption {
-  min-height: 5.5rem;
-  color: var(--muted);
+.teaser.is-open .teaser__x {
+  width: clamp(3.5rem, 8svh, 4.75rem);
 }
 
-.teaser__caption > * {
-  animation: teaser-in 0.5s var(--ease);
+.teaser__split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(100%, 68rem);
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+  overflow: hidden;
 }
 
-@keyframes teaser-in {
+.teaser:not(.is-open) .teaser__split {
+  height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.teaser.is-open .teaser__split {
+  animation: split-open 0.7s var(--ease);
+}
+
+.teaser.is-open .btn {
+  animation: split-open 0.7s var(--ease);
+}
+
+.teaser__play,
+.teaser__kvizz {
+  height: clamp(16rem, 42svh, 28rem);
+  border-radius: 1.25rem;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.teaser.is-open .teaser__play {
+  animation: split-left 0.75s var(--ease);
+}
+
+.teaser.is-open .teaser__kvizz {
+  animation: split-right 0.75s var(--ease);
+}
+
+.teaser__play {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  background:
+    radial-gradient(circle at 20% 20%, rgba(237, 0, 40, 0.35), transparent 55%),
+    #140006;
+  text-align: center;
+}
+
+.teaser__logo {
+  display: block;
+  width: min(86%, 18rem);
+  height: auto;
+}
+
+.teaser__play p {
+  font-size: clamp(2.2rem, min(5.2vw, 7svh), 3.8rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.teaser__kvizz {
+  position: relative;
+  margin: 0;
+  background: #1a0008;
+}
+
+.teaser__kvizz img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.teaser__catchline {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 2.5rem 1.25rem 1.25rem;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.82));
+  font-size: clamp(1.15rem, min(2.4vw, 3.4svh), 1.7rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  text-align: center;
+}
+
+@keyframes split-open {
   from {
     opacity: 0;
-    transform: translateY(12px);
   }
 }
 
-.teaser__title {
-  margin-bottom: 0.5rem;
-  font-size: clamp(1.6rem, 4vw, 2.6rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  color: var(--fg);
+@keyframes split-left {
+  from {
+    opacity: 0;
+    transform: translateX(-2.5rem);
+  }
 }
 
-.teaser__caption a {
-  color: #fff;
-  font-weight: 600;
+@keyframes split-right {
+  from {
+    opacity: 0;
+    transform: translateX(2.5rem);
+  }
+}
+
+@media (max-width: 720px) {
+  .teaser__split {
+    grid-template-columns: 1fr;
+  }
+
+  .teaser__play,
+  .teaser__kvizz {
+    height: 16rem;
+  }
 }

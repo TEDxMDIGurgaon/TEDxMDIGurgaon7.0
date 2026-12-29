@@ -12,7 +12,7 @@
   "descriptor": "x = independently organized TED event",
   "licenseLine": "This independent TEDx event is operated under license from TED.",
   "date": {
-    "label": "Date to be announced"
+    "label": "17th Jan, 2027"
   },
   "venue": {
     "label": "MDI Gurgaon",
@@ -48,8 +48,8 @@
   ],
   "waitlist": {
     "url": "",
-    "subject": "TEDx7.0 waitlist",
-    "body": "Hi TEDxMDIGurgaon team,\n\nPlease add me to the TEDx7.0 waitlist.\n\nName:\nOrganisation / college:\n\nThank you!"
+    "subject": "TEDxMDIGurgaon 7.0 registration",
+    "body": "Hi TEDxMDIGurgaon team,\n\nI would like to register for TEDxMDIGurgaon 7.0.\n\nName:\nOrganisation / college:\n\nThank you!"
   },
   "nav": [
     {
@@ -61,7 +61,7 @@
       "target": "about"
     },
     {
-      "label": "Speakers",
+      "label": "Event",
       "target": "speakers"
     },
     {
