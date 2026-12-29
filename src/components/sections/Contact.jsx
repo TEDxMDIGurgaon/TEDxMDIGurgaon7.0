@@ -3,6 +3,7 @@ import site from '../../lib/site'
 import Section from '../ui/Section'
 import Button from '../ui/Button'
 import { useContactForm } from '../ui/ContactForm'
+import { asset } from '../../lib/asset'
 import './Contact.css'
 
 export default function Contact() {
@@ -14,7 +15,7 @@ export default function Contact() {
         <Button size="sm" icon="mail" onClick={() => form.open('enquiry')}>
           {contact.cta}
         </Button>
-        <Button href={site.brochureUrl} variant="ghost" size="sm" icon="download" external>
+        <Button href={asset(site.brochureUrl)} variant="ghost" size="sm" icon="download" external>
           {contact.brochureCta}
           <span className="sr-only"> (PDF, opens in a new tab)</span>
         </Button>
